@@ -3,9 +3,9 @@
   "contributed": 14,
   "stars": 9,
   "followers": 18,
-  "commits": 2139,
-  "add": 3894195,
-  "rm": 564095,
+  "commits": 2147,
+  "add": 3908230,
+  "rm": 576750,
   "loc_by_repo": {
     "b65-benchmarks": [
       2467107,
@@ -16,8 +16,8 @@
       811
     ],
     "datum": [
-      505360,
-      380085
+      519395,
+      392740
     ],
     "dr-extension": [
       5716,

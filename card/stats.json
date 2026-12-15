@@ -1,11 +1,11 @@
 {
-  "repos": 95,
+  "repos": 96,
   "contributed": 14,
   "stars": 10,
   "followers": 17,
-  "commits": 2386,
-  "add": 3943300,
-  "rm": 584576,
+  "commits": 2434,
+  "add": 3959253,
+  "rm": 587835,
   "loc_by_repo": {
     "b65-benchmarks": [
       2467107,
@@ -16,12 +16,16 @@
       811
     ],
     "datum": [
-      519395,
-      392740
+      533784,
+      394957
     ],
     "dr-extension": [
       5716,
       856
+    ],
+    "homebrew-selara": [
+      58,
+      0
     ],
     "loqui": [
       731655,
@@ -32,8 +36,8 @@
       214
     ],
     "selara": [
-      98538,
-      23026
+      100044,
+      24068
     ],
     "snowopsdev": [
       63049,

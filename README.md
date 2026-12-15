@@ -40,7 +40,7 @@
 <b><a href="https://github.com/snowopsdev/selara">Selara</a></b>, 2026<br>
 <sub><i>Rust and one global hotkey</i></sub>
 <p><sub>Select any text, press a key, get a rewrite you can review word by word. macOS.</sub></p>
-<sub><!--revised:selara-->Last revised Oct 8 &nbsp;·&nbsp; v0.7.0<!--/revised--></sub>
+<sub><!--revised:selara-->Last revised Dec 14 &nbsp;·&nbsp; v0.8.0<!--/revised--></sub>
 </td>
 </tr>
 <tr>
@@ -50,7 +50,7 @@
 <b><a href="https://github.com/snowopsdev/datum">Datum</a></b>, 2026<br>
 <sub><i>TypeScript, Payload CMS, and an approval gate</i></sub>
 <p><sub>A governed content pipeline: research, generate, QA, then a person signs off.</sub></p>
-<sub><!--revised:datum-->Last revised Nov 30 &nbsp;·&nbsp; v0.9.0<!--/revised--></sub>
+<sub><!--revised:datum-->Last revised Dec 15 &nbsp;·&nbsp; v0.9.0<!--/revised--></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/snowopsdev/b65-benchmarks"><img src="assets/framed/b65.png" alt="B65 Benchmarks" width="380"></a>

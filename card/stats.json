@@ -3,9 +3,9 @@
   "contributed": 14,
   "stars": 10,
   "followers": 17,
-  "commits": 2434,
-  "add": 3959253,
-  "rm": 587835,
+  "commits": 2491,
+  "add": 3962557,
+  "rm": 588911,
   "loc_by_repo": {
     "b65-benchmarks": [
       2467107,
@@ -36,8 +36,8 @@
       214
     ],
     "selara": [
-      100044,
-      24068
+      103348,
+      25144
     ],
     "snowopsdev": [
       63049,

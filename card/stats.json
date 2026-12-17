@@ -3,9 +3,9 @@
   "contributed": 14,
   "stars": 10,
   "followers": 17,
-  "commits": 2491,
-  "add": 3962557,
-  "rm": 588911,
+  "commits": 2508,
+  "add": 3965896,
+  "rm": 589582,
   "loc_by_repo": {
     "b65-benchmarks": [
       2467107,
@@ -28,8 +28,8 @@
       0
     ],
     "loqui": [
-      731655,
-      124813
+      734994,
+      125484
     ],
     "omarchy-iplay50-mini-pro": [
       28914,

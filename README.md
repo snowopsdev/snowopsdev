@@ -40,7 +40,7 @@
 <b><a href="https://github.com/snowopsdev/selara">Selara</a></b>, 2026<br>
 <sub><i>Rust and one global hotkey</i></sub>
 <p><sub>Select any text, press a key, get a rewrite you can review word by word. macOS.</sub></p>
-<sub><!--revised:selara-->Last revised Dec 15 &nbsp;·&nbsp; v0.8.1<!--/revised--></sub>
+<sub><!--revised:selara-->Last revised Dec 25 &nbsp;·&nbsp; v0.8.1<!--/revised--></sub>
 </td>
 </tr>
 <tr>

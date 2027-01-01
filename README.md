@@ -32,7 +32,7 @@
 <b><a href="https://github.com/snowopsdev/loqui">Loqui</a></b>, 2026<br>
 <sub><i>Electron, C, and a microphone</i></sub>
 <p><sub>Local-first dictation, notes, and meetings, with a personal AI assistant. macOS and Linux.</sub></p>
-<sub><!--revised:loqui-->Last revised Dec 22<!--/revised--></sub>
+<sub><!--revised:loqui-->Last revised Dec 22, 2026<!--/revised--></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/snowopsdev/selara"><img src="assets/framed/selara.webp" alt="Selara" width="380"></a>
@@ -40,7 +40,7 @@
 <b><a href="https://github.com/snowopsdev/selara">Selara</a></b>, 2026<br>
 <sub><i>Rust and one global hotkey</i></sub>
 <p><sub>Select any text, press a key, get a rewrite you can review word by word. macOS.</sub></p>
-<sub><!--revised:selara-->Last revised Dec 27 &nbsp;·&nbsp; v0.8.1<!--/revised--></sub>
+<sub><!--revised:selara-->Last revised Dec 27, 2026 &nbsp;·&nbsp; v0.8.1<!--/revised--></sub>
 </td>
 </tr>
 <tr>
@@ -50,7 +50,7 @@
 <b><a href="https://github.com/snowopsdev/datum">Datum</a></b>, 2026<br>
 <sub><i>TypeScript, Payload CMS, and an approval gate</i></sub>
 <p><sub>A governed content pipeline: research, generate, QA, then a person signs off.</sub></p>
-<sub><!--revised:datum-->Last revised Dec 15 &nbsp;·&nbsp; v0.9.0<!--/revised--></sub>
+<sub><!--revised:datum-->Last revised Dec 15, 2026 &nbsp;·&nbsp; v0.9.0<!--/revised--></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/snowopsdev/b65-benchmarks"><img src="assets/framed/b65.png" alt="B65 Benchmarks" width="380"></a>
@@ -58,7 +58,7 @@
 <b><a href="https://github.com/snowopsdev/b65-benchmarks">B65 Benchmarks</a></b>, 2026<br>
 <sub><i>llama.cpp, Python, and 32 GB of VRAM</i></sub>
 <p><sub>Seven rounds of local LLM benchmarks on Intel Arc Pro B65. SYCL vs Vulkan, raw runs included.</sub></p>
-<sub><!--revised:b65-benchmarks-->Last revised Nov 16<!--/revised--></sub>
+<sub><!--revised:b65-benchmarks-->Last revised Nov 16, 2026<!--/revised--></sub>
 </td>
 </tr>
 <tr>
@@ -68,7 +68,7 @@
 <b><a href="https://github.com/snowopsdev/dr-extension">DR Lookup</a></b>, 2026<br>
 <sub><i>JavaScript, Chrome, and the Ahrefs API</i></sub>
 <p><sub>Domain Rating for any site, one click away, with a trail of the ones you checked.</sub></p>
-<sub><!--revised:dr-extension-->Last revised Nov 19 &nbsp;·&nbsp; v1.3.0<!--/revised--></sub>
+<sub><!--revised:dr-extension-->Last revised Nov 19, 2026 &nbsp;·&nbsp; v1.3.0<!--/revised--></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://x.com/snowopsdev"><img src="assets/framed/in-preparation.png" alt="An empty frame: the next exhibit, in preparation" width="380"></a>
